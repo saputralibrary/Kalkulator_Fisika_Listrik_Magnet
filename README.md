@@ -1,2 +1,2 @@
-# kalkulator_fisika_listrik_magnet
-kalkulator_fisika_listrik_magnet
+# kalkulator-fisika-listrik-magnet
+kalkulator-fisika-listrik-magnet
